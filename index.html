@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>KKG Gugus IV Kalijaga - Website Resmi, e-Sertifikat 2026 & Kalijaga Fest</title>
+  <title>KKG Gugus IV Kalijaga - Website Resmi & Portal e-Sertifikat 2026</title>
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -101,13 +101,11 @@
         <nav class="hidden lg:flex items-center gap-5 text-sm font-semibold text-slate-600 dark:text-slate-300">
           <a href="#beranda" onclick="playBeep(520)" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Beranda</a>
           <a href="#sertifikat" onclick="playBeep(700)" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs transition-all flex items-center gap-1.5 shadow-sm shadow-emerald-600/20">
-            <i data-lucide="award" class="w-3.5 h-3.5"></i> e-Sertifikat 2026
-            <span class="px-1.5 py-0.2 rounded bg-white/20 text-[9px] uppercase tracking-wider">Baru</span>
+            <i data-lucide="award" class="w-3.5 h-3.5"></i> Klaim e-Sertifikat
           </a>
-          <a href="#materi" onclick="playBeep(520)" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Bank Materi</a>
-          <a href="/funmatch/" onclick="playBeep(700)" class="px-3 py-1.5 rounded-lg bg-orange-500 hover:bg-orange-600 text-white font-bold text-xs transition-all flex items-center gap-1 shadow-sm">⚽ Fun Match</a>
-          <a href="#fest" onclick="playBeep(520)" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Kalijaga Fest</a>
-          <a href="#survey-sas" onclick="playBeep(520)" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Arsip SAS</a>
+          <a href="#materi" onclick="playBeep(520)" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Administrasi Pembelajaran</a>
+          <a href="/funmatch/" onclick="playBeep(700)" class="px-3 py-1.5 rounded-lg bg-orange-500 hover:bg-orange-600 text-white font-bold text-xs transition-all flex items-center gap-1 shadow-sm">⚽ Fun Match Futsal</a>
+          <a href="#fest" onclick="playBeep(520)" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Kalijaga Fest 2026</a>
         </nav>
 
         <!-- Toggle Tema -->
@@ -127,13 +125,12 @@
     <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 px-4 py-3 space-y-1.5 shadow-lg">
       <a href="#beranda" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Beranda</a>
       <a href="#sertifikat" onclick="closeMobileMenu()" class="flex items-center justify-between px-3 py-2.5 rounded-xl text-sm font-bold bg-emerald-50 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-300 border border-emerald-200 dark:border-emerald-800">
-        <span class="flex items-center gap-2"><i data-lucide="award" class="w-4 h-4"></i> e-Sertifikat 2026 & TNA 2027</span>
+        <span class="flex items-center gap-2"><i data-lucide="award" class="w-4 h-4"></i> Klaim e-Sertifikat</span>
         <span class="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] uppercase">Aktif</span>
       </a>
-      <a href="#materi" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Bank Materi</a>
-      <a href="/funmatch/" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-orange-600 dark:text-orange-400 hover:bg-orange-50 dark:hover:bg-slate-800">⚽ Aplikasi Fun Match Futsal</a>
+      <a href="#materi" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Administrasi Pembelajaran</a>
+      <a href="/funmatch/" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-orange-600 dark:text-orange-400 hover:bg-orange-50 dark:hover:bg-slate-800">⚽ Fun Match Futsal</a>
       <a href="#fest" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Kalijaga Fest 2026</a>
-      <a href="#survey-sas" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Arsip Pemetaan SAS 1</a>
     </div>
   </header>
 
@@ -153,35 +150,31 @@
       <div class="flex flex-wrap justify-center items-center gap-3">
         <a href="#sertifikat" onclick="playBeep(750)" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-lg shadow-emerald-600/25 transition-all hover:scale-105">
           <i data-lucide="award" class="w-4 h-4"></i>
-          Klaim e-Sertifikat & TNA 2027
+          Klaim e-Sertifikat
         </a>
         <a href="/funmatch/" onclick="playBeep(700)" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-gradient-to-r from-orange-500 to-amber-600 hover:from-orange-600 hover:to-amber-700 text-white font-bold text-sm shadow-lg shadow-orange-500/20 transition-all hover:scale-105">
           <i data-lucide="trophy" class="w-4 h-4"></i>
-          Aplikasi Fun Match Futsal
+          Fun Match Futsal
         </a>
         <a href="#materi" onclick="playBeep(520)" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:text-brand-600 dark:hover:text-brand-400 font-semibold text-sm shadow-sm transition-all hover:scale-105">
           <i data-lucide="folder" class="w-4 h-4"></i>
-          Bank Materi
+          Administrasi Pembelajaran
         </a>
       </div>
     </div>
   </section>
 
-  <!-- ==================== SECTION BARU: PORTAL e-SERTIFIKAT 2026 & TNA 2027 ==================== -->
-  <section id="sertifikat" class="py-14 md:py-18 border-t border-slate-200 dark:border-slate-800 bg-gradient-to-b from-emerald-50/70 via-white to-slate-50/50 dark:from-emerald-950/25 dark:via-slate-950 dark:to-slate-900/40 scroll-mt-16">
+  <!-- ==================== SECTION PENERBITAN E-SERTIFIKAT KKG 2026 ==================== -->
+  <section id="sertifikat" class="py-14 md:py-18 border-t border-slate-200 dark:border-slate-800 bg-gradient-to-b from-emerald-50/70 via-white to-slate-50/50 dark:from-emerald-950/25 dark:via-slate-950 dark:to-slate-900/40 scroll-mt-20">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 reveal">
       
       <!-- Header Portal -->
       <div class="text-center max-w-3xl mx-auto mb-8">
-        <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950/80 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 text-xs font-extrabold uppercase tracking-wider mb-3">
-          <span class="w-2 h-2 rounded-full bg-emerald-500 animate-pulse"></span>
-          Layanan Aktif Akhir Tahun &bull; Desember 2026
-        </span>
         <h2 class="text-2xl sm:text-4xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-          Portal e-Sertifikat Kegiatan 2026 &amp; Evaluasi Kebutuhan (TNA) 2027
+          Penerbitan E-Sertifikat KKG 2026
         </h2>
         <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300 mt-3 leading-relaxed">
-          Layanan penerbitan e-Sertifikat otomatis untuk <strong>8 kegiatan KKG Gugus IV Kalijaga tahun 2026 (total hingga 40 JP)</strong> sekaligus penjaringan aspirasi program kerja tahun 2027.
+          Pilih kegiatan yang diikuti, isi evaluasi &amp; analisis kebutuhan, lalu sertifikat akan dikirim otomatis ke email dalam <strong>1–2 menit</strong> (atau unduh manual melalui menu Arsip Sertifikat).
         </p>
       </div>
 
@@ -190,22 +183,22 @@
         <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3 shadow-xs">
           <div class="w-8 h-8 rounded-lg bg-brand-600 text-white font-bold text-xs flex items-center justify-center shrink-0">1</div>
           <div>
-            <h3 class="font-bold text-xs sm:text-sm text-slate-900 dark:text-white">Isi Evaluasi &amp; TNA 2027</h3>
+            <h3 class="font-bold text-xs sm:text-sm text-slate-900 dark:text-white">Isi Formulir</h3>
             <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Tulis nama &amp; gelar dengan tepat, lalu centang kegiatan yang dihadiri.</p>
           </div>
         </div>
         <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3 shadow-xs">
           <div class="w-8 h-8 rounded-lg bg-emerald-600 text-white font-bold text-xs flex items-center justify-center shrink-0">2</div>
           <div>
-            <h3 class="font-bold text-xs sm:text-sm text-slate-900 dark:text-white">Terkirim Otomatis ke Email</h3>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">PDF sertifikat bernomor resmi masuk ke email dalam 1–2 menit.</p>
+            <h3 class="font-bold text-xs sm:text-sm text-slate-900 dark:text-white">Cek Kotak Masuk Email</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">sertifikat bernomor resmi masuk ke email dalam 1–2 menit.</p>
           </div>
         </div>
         <div class="p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 flex items-start gap-3 shadow-xs">
           <div class="w-8 h-8 rounded-lg bg-amber-500 text-white font-bold text-xs flex items-center justify-center shrink-0">3</div>
           <div>
-            <h3 class="font-bold text-xs sm:text-sm text-slate-900 dark:text-white">Unduh Mandiri di Arsip</h3>
-            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Jika email belum masuk/cek Spam, unduh langsung via Tab Arsip PDF.</p>
+            <h3 class="font-bold text-xs sm:text-sm text-slate-900 dark:text-white">Unduh Mandiri di menu Arsip Sertifikat</h3>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Jika email belum masuk coba cek Spam atau unduh langsung via menu Arsip Sertifikat.</p>
           </div>
         </div>
       </div>
@@ -218,7 +211,7 @@
           class="flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl text-xs sm:text-sm font-bold bg-emerald-600 text-white border-2 border-emerald-600 shadow-md shadow-emerald-600/20 transition-all"
         >
           <i data-lucide="file-check-2" class="w-4 h-4"></i>
-          <span>1. Formulir Evaluasi &amp; Klaim Otomatis</span>
+          <span>Isi Formulir</span>
         </button>
         <button
           id="certBtnDrive"
@@ -226,40 +219,40 @@
           class="flex items-center justify-center gap-2 px-5 py-3.5 rounded-2xl text-xs sm:text-sm font-semibold bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 border-2 border-slate-200 dark:border-slate-700 hover:border-emerald-500 transition-all"
         >
           <i data-lucide="folder-search" class="w-4 h-4 text-emerald-600"></i>
-          <span>2. Cek &amp; Unduh Mandiri (Arsip PDF Drive)</span>
+          <span>Menu Arsip Sertifikat</span>
         </button>
       </div>
 
       <!-- Container Tab Portal Sertifikat -->
       <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xl overflow-hidden mb-8">
         
-        <!-- TAB 1: GOOGLE FORM -->
+        <!-- TAB 1: GOOGLE FORM SERTIFIKAT KKG 2026 -->
         <div id="cert-tab-form" class="cert-tab-content active">
           <div class="px-5 py-4 bg-slate-50 dark:bg-slate-800/80 border-b border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div class="text-xs sm:text-sm">
-              <span class="font-bold text-slate-900 dark:text-white block">Formulir Evaluasi 2026 &amp; TNA Program 2027</span>
+              <span class="font-bold text-slate-900 dark:text-white block">Formulir Sertifikat KKG 2026</span>
               <span class="text-slate-500 dark:text-slate-400">Mohon centang kegiatan sesuai rekap kehadiran sebenarnya.</span>
             </div>
             <a
-              href="https://docs.google.com/forms/d/1EXjDLkWffQBnJMw3yA3O6M3XhvLCuQsJi4r3B6fC8sw/viewform"
+              href="https://docs.google.com/forms/d/1S6EX2f0UbqpJYQ7vofHiqQfbqu85vyulsiZsfIlg0xs/viewform"
               target="_blank"
               rel="noopener noreferrer"
               onclick="playBeep(700)"
               class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-bold text-xs shadow-sm transition-all shrink-0"
             >
               <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
-              Buka Form di Tab Baru
+              Buka Formulir di Tab Baru
             </a>
           </div>
           <div class="w-full bg-white">
             <iframe
-              src="https://docs.google.com/forms/d/1EXjDLkWffQBnJMw3yA3O6M3XhvLCuQsJi4r3B6fC8sw/viewform?embedded=true"
+              src="https://docs.google.com/forms/d/1S6EX2f0UbqpJYQ7vofHiqQfbqu85vyulsiZsfIlg0xs/viewform?embedded=true"
               width="100%"
-              height="760"
+              height="950"
               frameborder="0"
               marginheight="0"
               marginwidth="0"
-              title="Formulir Evaluasi dan Klaim e-Sertifikat KKG Gugus IV Kalijaga 2026"
+              title="Formulir Sertifikat KKG 2026"
               class="w-full block"
             >Memuat formulir...</iframe>
           </div>
@@ -269,11 +262,11 @@
         <div id="cert-tab-drive" class="cert-tab-content">
           <div class="px-5 py-4 bg-emerald-50/70 dark:bg-emerald-950/40 border-b border-slate-200 dark:border-slate-700 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
             <div class="text-xs sm:text-sm">
-              <span class="font-bold text-slate-900 dark:text-white block">Arsip Publik PDF Sertifikat KKG Gugus IV Kalijaga 2026</span>
-              <span class="text-slate-600 dark:text-slate-300">Gunakan <strong>Ctrl+F</strong> (atau Cari di Halaman) untuk mencari nama Anda.</span>
+              <span class="font-bold text-slate-900 dark:text-white block">Menu Arsip Sertifikat KKG Gugus IV Kalijaga 2026</span>
+              <span class="text-slate-600 dark:text-slate-300">Silakan cek folder <strong>Spam/Promosi</strong> di email terlebih dahulu, atau cari file PDF Anda langsung berdasarkan nama/kegiatan di bawah ini.</span>
             </div>
             <a
-              href="https://drive.google.com/drive/folders/1pizrQJ5bfFGN0SWTxybMn2zThJFBZD8M"
+              href="https://drive.google.com/drive/folders/1pizrQJ5bfFGN0SWTxybMn2zThJFBZD8M?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               onclick="playBeep(700)"
@@ -286,9 +279,7 @@
           <div class="w-full bg-white">
             <iframe
               src="https://drive.google.com/embeddedfolderview?id=1pizrQJ5bfFGN0SWTxybMn2zThJFBZD8M#list"
-              width="100%"
-              height="520"
-              frameborder="0"
+              style="width:100%; height:560px; border:0;"
               title="Arsip PDF e-Sertifikat KKG Gugus IV Kalijaga 2026"
               class="w-full block"
             ></iframe>
@@ -297,22 +288,22 @@
 
       </div>
 
-      <!-- Daftar Ringkas 8 Kegiatan KKG 2026 yang Dapat Diklaim -->
+      <!-- Daftar 8 Kegiatan KKG 2026 -->
       <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4 pb-3 border-b border-slate-100 dark:border-slate-800">
           <h3 class="font-extrabold text-sm sm:text-base text-slate-900 dark:text-white flex items-center gap-2">
             <i data-lucide="list-checks" class="w-4 h-4 text-emerald-600"></i>
-            Daftar 8 Kegiatan KKG Gugus IV Kalijaga 2026 yang Dapat Diklaim
+            Daftar Kegiatan KKG Gugus IV Kalijaga 2026
           </h3>
           <span class="text-xs font-bold text-emerald-700 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-950/60 px-2.5 py-1 rounded-lg w-fit">
-            Total Akumulasi: 40 JP
+            Total Akumulasi 40 JP
           </span>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs sm:text-sm">
           <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 flex items-start justify-between gap-3">
             <div>
-              <span class="font-bold text-slate-900 dark:text-white block">1. Pemanfaatan PID di Sekolah Dasar</span>
+              <span class="font-bold text-slate-900 dark:text-white block">Kegiatan 1: Pemanfaatan PID di Sekolah Dasar</span>
               <span class="text-xs text-slate-500 dark:text-slate-400">SDN Kalijaga Permai</span>
             </div>
             <span class="px-2 py-0.5 rounded bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 font-bold text-xs shrink-0">4 JP</span>
@@ -320,7 +311,7 @@
 
           <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 flex items-start justify-between gap-3">
             <div>
-              <span class="font-bold text-slate-900 dark:text-white block">2. Halal Bihalal: Fitrah Pendidik</span>
+              <span class="font-bold text-slate-900 dark:text-white block">Kegiatan 2: Halal Bihalal: &ldquo;Fitrah Pendidik: Bersih Hati, Tinggi Kompetensi, Melangkah ke Tanah Suci&rdquo;</span>
               <span class="text-xs text-slate-500 dark:text-slate-400">SDN Pesantren</span>
             </div>
             <span class="px-2 py-0.5 rounded bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 font-bold text-xs shrink-0">4 JP</span>
@@ -328,7 +319,7 @@
 
           <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 flex items-start justify-between gap-3">
             <div>
-              <span class="font-bold text-slate-900 dark:text-white block">3. Pembelajaran Coding di Sekolah Dasar</span>
+              <span class="font-bold text-slate-900 dark:text-white block">Kegiatan 3: Pembelajaran Coding di Sekolah Dasar</span>
               <span class="text-xs text-slate-500 dark:text-slate-400">SDN Argasunya</span>
             </div>
             <span class="px-2 py-0.5 rounded bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 font-bold text-xs shrink-0">4 JP</span>
@@ -336,7 +327,7 @@
 
           <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 flex items-start justify-between gap-3">
             <div>
-              <span class="font-bold text-slate-900 dark:text-white block">4. Implementasi Media Pembelajaran Digital</span>
+              <span class="font-bold text-slate-900 dark:text-white block">Kegiatan 4: Implementasi Media Pembelajaran Digital</span>
               <span class="text-xs text-slate-500 dark:text-slate-400">SDIT Muhammadiyah</span>
             </div>
             <span class="px-2 py-0.5 rounded bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 font-bold text-xs shrink-0">4 JP</span>
@@ -344,7 +335,7 @@
 
           <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 flex items-start justify-between gap-3">
             <div>
-              <span class="font-bold text-slate-900 dark:text-white block">5. Peran Pengawas dalam Administrasi Pembelajaran</span>
+              <span class="font-bold text-slate-900 dark:text-white block">Kegiatan 5: Peran Pengawas dalam Administrasi Pembelajaran</span>
               <span class="text-xs text-slate-500 dark:text-slate-400">SDN Taman Kalijaga Permai</span>
             </div>
             <span class="px-2 py-0.5 rounded bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 font-bold text-xs shrink-0">4 JP</span>
@@ -352,7 +343,7 @@
 
           <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 flex items-start justify-between gap-3">
             <div>
-              <span class="font-bold text-slate-900 dark:text-white block">6. Penguatan Literasi dan Numerasi</span>
+              <span class="font-bold text-slate-900 dark:text-white block">Kegiatan 6: Penguatan Literasi dan Numerasi</span>
               <span class="text-xs text-slate-500 dark:text-slate-400">SDN Penggung 1</span>
             </div>
             <span class="px-2 py-0.5 rounded bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 font-bold text-xs shrink-0">8 JP</span>
@@ -360,7 +351,7 @@
 
           <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 flex items-start justify-between gap-3">
             <div>
-              <span class="font-bold text-slate-900 dark:text-white block">7. Penguatan Sistem Penjaminan Mutu Internal Sekolah</span>
+              <span class="font-bold text-slate-900 dark:text-white block">Kegiatan 7: Penguatan Sistem Penjaminan Mutu Internal Sekolah</span>
               <span class="text-xs text-slate-500 dark:text-slate-400">SDN Kebon Pelok</span>
             </div>
             <span class="px-2 py-0.5 rounded bg-amber-100 dark:bg-amber-950 text-amber-700 dark:text-amber-300 font-bold text-xs shrink-0">8 JP</span>
@@ -368,7 +359,7 @@
 
           <div class="p-3.5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/70 dark:border-slate-700/60 flex items-start justify-between gap-3">
             <div>
-              <span class="font-bold text-slate-900 dark:text-white block">8. Festival Guru Kalijaga</span>
+              <span class="font-bold text-slate-900 dark:text-white block">Kegiatan 8: Festival Guru Kalijaga</span>
               <span class="text-xs text-slate-500 dark:text-slate-400">SD CIS</span>
             </div>
             <span class="px-2 py-0.5 rounded bg-brand-100 dark:bg-brand-950 text-brand-700 dark:text-brand-300 font-bold text-xs shrink-0">4 JP</span>
@@ -376,39 +367,6 @@
         </div>
       </div>
 
-    </div>
-  </section>
-
-  <!-- Seksi Arsip: Pemetaan Materi SAS Semester 1 (Sudah Terlaksana) -->
-  <section id="survey-sas" class="py-12 border-t border-slate-200 dark:border-slate-800 bg-gradient-to-b from-slate-100/60 to-transparent dark:from-slate-900/50 dark:to-transparent">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 reveal">
-      <div class="relative overflow-hidden rounded-3xl p-8 sm:p-10 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-md">
-        <div class="flex flex-col md:flex-row items-center justify-between gap-8">
-          <div class="space-y-3 text-center md:text-left">
-            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-md bg-emerald-100 dark:bg-emerald-950/60 text-emerald-700 dark:text-emerald-400 text-xs font-bold uppercase tracking-wider">
-              <i data-lucide="check-circle-2" class="w-3.5 h-3.5"></i>
-              Arsip Asesmen Semester 1 (Terlaksana)
-            </span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white tracking-tight">
-              Pemetaan Materi (SAS 1)
-            </h2>
-            <p class="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed max-w-xl">
-              Pendataan materi/bab ajar oleh guru kelas telah <strong>selesai digunakan</strong> oleh tim penulis sebagai acuan penyusunan naskah soal Sumatif Akhir Semester (SAS) 1 Gugus IV Kalijaga.
-            </p>
-            <div class="flex items-center justify-center md:justify-start gap-4 pt-1 text-xs text-slate-500 dark:text-slate-400">
-              <span class="inline-flex items-center gap-1"><i data-lucide="check" class="w-3.5 h-3.5 text-emerald-500"></i> Kelas 1 - 6</span>
-              <span class="inline-flex items-center gap-1"><i data-lucide="check" class="w-3.5 h-3.5 text-emerald-500"></i> Naskah Terbit</span>
-              <span class="inline-flex items-center gap-1"><i data-lucide="check" class="w-3.5 h-3.5 text-emerald-500"></i> Terarsip</span>
-            </div>
-          </div>
-          <div class="shrink-0 w-full md:w-auto text-center">
-            <a href="https://forms.gle/xLnpkRZzP87LYiVU7" target="_blank" rel="noopener noreferrer" onclick="playBeep(520)" class="w-full md:w-auto inline-flex items-center justify-center gap-2.5 px-7 py-3.5 rounded-2xl bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-200 border border-slate-300 dark:border-slate-700 font-bold text-sm transition-all">
-              <i data-lucide="archive" class="w-4 h-4"></i>
-              Lihat Arsip Formulir
-            </a>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -432,7 +390,7 @@
     </div>
   </section>
 
-  <!-- Bank Materi -->
+  <!-- Administrasi Pembelajaran -->
   <section id="materi" class="py-16 md:py-20">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 reveal">
       <div class="relative overflow-hidden rounded-3xl p-8 sm:p-12 bg-gradient-to-br from-brand-700 via-brand-800 to-indigo-900 text-white shadow-2xl">
@@ -440,7 +398,7 @@
         <div class="relative z-10 text-center sm:text-left sm:flex sm:items-center sm:justify-between gap-8">
           <div>
             <span class="inline-block px-3 py-1 rounded-md bg-white/15 text-white/90 text-xs font-semibold tracking-wider uppercase mb-3">Repositori Kegiatan</span>
-            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-3">Bank Materi & Perangkat Pembelajaran</h2>
+            <h2 class="text-2xl sm:text-3xl font-extrabold tracking-tight mb-3">Administrasi Pembelajaran &amp; Perangkat Ajar</h2>
             <p class="text-brand-100 text-sm sm:text-base max-w-xl leading-relaxed">
               Silakan klik tombol di samping untuk membuka repositori modul ajar, administrasi kelas, dan materi pelatihan.
             </p>
@@ -448,7 +406,7 @@
           <div class="mt-6 sm:mt-0 flex-shrink-0">
             <a href="https://drive.google.com/drive/folders/1tT3oeSIYawMHs5-n3Yrxiun69wd9L6vE" target="_blank" rel="noopener noreferrer" onclick="playBeep(700)" class="inline-flex items-center gap-3 px-7 py-4 rounded-2xl bg-white text-brand-800 hover:bg-brand-50 font-bold text-sm sm:text-base shadow-lg hover:shadow-xl transition-all hover:scale-105">
               <i data-lucide="cloud-download" class="w-5 h-5 text-brand-600"></i>
-              Buka Materi
+              Buka Administrasi Pembelajaran
             </a>
           </div>
         </div>
@@ -456,67 +414,26 @@
     </div>
   </section>
 
-  <!-- Kalijaga Festival & Rekap Program 2026 -->
+  <!-- Kalijaga Festival & Agenda Terkini -->
   <section id="fest" class="py-16 border-t border-slate-200 dark:border-slate-800 bg-slate-100/50 dark:bg-slate-900/40">
     <div class="max-w-5xl mx-auto px-4 sm:px-6">
       
       <!-- Header Fest -->
       <div class="text-center max-w-3xl mx-auto mb-10 reveal">
-        <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-100 dark:bg-emerald-950/70 text-emerald-700 dark:text-emerald-300 text-xs uppercase font-extrabold tracking-widest mb-2">
-          <i data-lucide="sparkles" class="w-3.5 h-3.5"></i> Laporan &amp; Dokumentasi Program
-        </span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-slate-900 dark:text-white mt-1 mb-2">KALIJAGA FESTIVAL 2026</h2>
         <p class="text-sm sm:text-base font-black tracking-wide text-brand-700 dark:text-brand-300 uppercase mb-4">
           &ldquo;MERDEKA BERKARYA, BERGERAK BERSAMA, BERDAYA SEPENUHNYA!&rdquo;
         </p>
         <p class="text-sm sm:text-base text-slate-600 dark:text-slate-300">
-          <strong>Telah sukses diselenggarakan:</strong> Puncak perayaan unjuk karya, perlombaan akademik dan seni, serta penganugerahan pendidik bertempat di <strong>SDN Penggung 1</strong> dan <strong>SD CIS</strong> pada November 2026.
+          <strong>Telah sukses diselenggarakan:</strong> Puncak perayaan unjuk karya, perlombaan akademik dan seni, serta penganugerahan pendidik.
         </p>
       </div>
 
-      <!-- Status Capaian Program 2026 (Pengganti Countdown) -->
-      <div class="reveal max-w-2xl mx-auto mb-10 p-6 rounded-2xl bg-white dark:bg-slate-800 border border-emerald-200 dark:border-emerald-800/60 shadow-sm text-center">
-        <div class="inline-flex items-center gap-2 text-xs sm:text-sm font-extrabold uppercase tracking-wider text-emerald-600 dark:text-emerald-400 mb-4">
-          <i data-lucide="check-circle" class="w-4 h-4"></i>
-          <span>Agenda Terlaksana &mdash; Terima Kasih atas Partisipasi Seluruh Sekolah Gugus IV Kalijaga!</span>
-        </div>
-        <div class="grid grid-cols-2 sm:grid-cols-4 gap-3">
-          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-100 dark:border-slate-700/60">
-            <span class="text-2xl sm:text-3xl font-black text-brand-600 dark:text-brand-400 block">8</span>
-            <span class="text-[11px] uppercase font-semibold text-slate-500">Sekolah Anggota</span>
-          </div>
-          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-100 dark:border-slate-700/60">
-            <span class="text-2xl sm:text-3xl font-black text-emerald-600 dark:text-emerald-400 block">8</span>
-            <span class="text-[11px] uppercase font-semibold text-slate-500">Program Bersertifikat</span>
-          </div>
-          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-100 dark:border-slate-700/60">
-            <span class="text-2xl sm:text-3xl font-black text-amber-500 block">40</span>
-            <span class="text-[11px] uppercase font-semibold text-slate-500">Total JP Terbit</span>
-          </div>
-          <div class="p-3 rounded-xl bg-slate-50 dark:bg-slate-900 border border-slate-100 dark:border-slate-700/60">
-            <span class="text-2xl sm:text-3xl font-black text-indigo-600 dark:text-indigo-400 block">2027</span>
-            <span class="text-[11px] uppercase font-semibold text-slate-500">Penjaringan TNA</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Action Buttons -->
-      <div class="reveal flex flex-wrap items-center justify-center gap-4 mb-8">
-        <a href="https://drive.google.com/drive/folders/1qh0w3eCz3kwze4aj_EqGBqX-lhMuZUxO?usp=sharing" target="_blank" rel="noopener noreferrer" onclick="playBeep(700)" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-slate-900 hover:bg-black dark:bg-white dark:hover:bg-slate-100 text-white dark:text-slate-900 font-bold text-sm shadow-md transition-all hover:scale-105">
-          <i data-lucide="file-text" class="w-4 h-4 text-brand-400 dark:text-brand-600"></i>
-          Arsip Juknis &amp; Dokumentasi Lomba
-        </a>
-        <a href="#sertifikat" onclick="playBeep(700)" class="inline-flex items-center gap-2.5 px-6 py-3.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-sm shadow-md transition-all hover:scale-105">
-          <i data-lucide="award" class="w-4 h-4"></i>
-          Klaim e-Sertifikat Peserta
-        </a>
-      </div>
-
       <!-- Info Dokumentasi & Klaim Sertifikat -->
-      <div class="reveal max-w-2xl mx-auto mb-16 p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 flex items-start gap-3">
+      <div class="reveal max-w-2xl mx-auto mb-14 p-4 rounded-xl bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800 flex items-start gap-3">
         <i data-lucide="info" class="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5"></i>
         <p class="text-sm text-emerald-900 dark:text-emerald-200 font-medium">
-          Seluruh peserta kegiatan dan Festival Guru Kalijaga 2026 dapat mengunduh e-Sertifikat resmi melalui <a href="#sertifikat" class="underline font-bold">Portal e-Sertifikat 2026</a> di bagian atas halaman ini.
+          Seluruh peserta kegiatan KKG Gugus IV Kalijaga dapat mengunduh e-Sertifikat resmi melalui <a href="#sertifikat" class="underline font-bold">Portal e-Sertifikat 2026</a> di bagian atas halaman ini.
         </p>
       </div>
 
@@ -525,16 +442,16 @@
         <div class="flex flex-col sm:flex-row justify-center items-center gap-3 mb-8 border-b border-slate-200 dark:border-slate-800 pb-4">
           
           <button onclick="switchTab('tab-fest', this)" class="tab-btn px-6 py-2.5 rounded-full text-sm font-bold bg-white dark:bg-slate-800 border-2 border-brand-500 text-brand-600 dark:text-brand-400 shadow-sm transition-all" data-target="tab-fest">
-            Rangkaian Semester 2 &amp; Kalijaga Fest
+            Agenda Terkini
           </button>
           
           <button onclick="switchTab('tab-arsip', this)" class="tab-btn px-6 py-2.5 rounded-full text-sm font-semibold bg-transparent text-slate-500 dark:text-slate-400 border border-transparent hover:bg-slate-200 dark:hover:bg-slate-800 transition-all" data-target="tab-arsip">
-            Arsip Program Semester 1 (2026)
+            Arsip Program 2026
           </button>
 
         </div>
 
-        <!-- Konten Tab 1: Semester 2 & Kalijaga Fest -->
+        <!-- Konten Tab 1: Agenda Terkini -->
         <div id="tab-fest" class="tab-content active">
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             
@@ -546,49 +463,37 @@
                   <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-ping"></span> Agenda Aktif Saat Ini
                 </span>
               </div>
-              <h4 class="font-extrabold text-slate-900 dark:text-white text-base">Refleksi Akhir Tahun, TNA Program 2027 &amp; Penerbitan e-Sertifikat</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 mb-3">Evaluasi menyeluruh pelaksanaan KKG 2026, penjaringan kebutuhan pelatihan guru tahun 2027, dan klaim mandiri e-Sertifikat 8 kegiatan.</p>
+              <h4 class="font-extrabold text-slate-900 dark:text-white text-base">Refleksi Akhir Tahun, Survei Analisis Kebutuhan &amp; E-Sertifikat</h4>
+              <p class="text-xs text-slate-600 dark:text-slate-300 mt-1 mb-3">Evaluasi menyeluruh pelaksanaan KKG 2026, penjaringan kebutuhan pelatihan guru tahun 2027, dan klaim mandiri e-Sertifikat 40 JP.</p>
               <a href="#sertifikat" onclick="playBeep(700)" class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white font-bold text-xs shadow-sm transition-all">
-                <i data-lucide="award" class="w-3.5 h-3.5"></i> Isi Refleksi &amp; Klaim e-Sertifikat
+                <i data-lucide="award" class="w-3.5 h-3.5"></i> Isi Formulir
               </a>
             </div>
 
-            <div class="p-5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80">
+            <div class="p-5 rounded-2xl bg-brand-50/70 dark:bg-brand-950/40 border border-brand-200 dark:border-brand-800">
               <div class="flex items-center justify-between mb-2">
-                <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs font-bold">Selasa, 29 September 2026</span>
-                <span class="inline-flex items-center gap-1 text-[10px] uppercase font-bold text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle" class="w-3 h-3"></i> Terlaksana</span>
+                <span class="inline-block px-2.5 py-1 rounded-md bg-brand-600 text-white text-xs font-bold">Kamis, 10 Desember 2026</span>
+                <span class="inline-flex items-center gap-1 text-[10px] uppercase font-bold text-emerald-700 dark:text-emerald-400"><i data-lucide="check-circle" class="w-3 h-3"></i> Terlaksana</span>
               </div>
-              <h4 class="font-bold text-slate-900 dark:text-white text-base">Peran Pengawas dalam Administrasi Pembelajaran</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1"><i data-lucide="map-pin" class="w-3 h-3 inline mr-1"></i>SDN Taman Kalijaga Permai (4 JP)</p>
-            </div>
-
-            <div id="antologi" class="p-5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 scroll-mt-24">
-              <div class="flex items-center justify-between mb-2">
-                <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs font-bold">Oktober 2026</span>
-                <span class="inline-flex items-center gap-1 text-[10px] uppercase font-bold text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle" class="w-3 h-3"></i> Terlaksana</span>
-              </div>
-              <h4 class="font-bold text-slate-900 dark:text-white text-base">Writing Class &amp; Antologi Guru Gugus IV</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1 mb-2.5">Penulisan naskah buku antologi "Sisi Lain" pendidik Gugus IV.</p>
-              <a href="https://forms.gle/p9T7NWdPCNrfofsZ9" target="_blank" rel="noopener noreferrer" onclick="playBeep(520)" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-600 dark:text-brand-400 hover:underline">
-                <i data-lucide="pen-tool" class="w-3.5 h-3.5"></i> Arsip Formulir Antologi
-              </a>
+              <h4 class="font-bold text-brand-900 dark:text-brand-100 text-base">Kalijaga Festival 2026</h4>
+              <p class="text-xs text-brand-800/80 dark:text-brand-200/80 mt-1">Pameran karya, lomba guru &amp; siswa, dan Festival Guru Kalijaga di SD CIS (4 JP).</p>
             </div>
 
             <div class="p-5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80">
               <div class="flex items-center justify-between mb-2">
-                <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs font-bold">Oktober 2026</span>
+                <span class="inline-block px-2.5 py-1 rounded-md bg-purple-100 dark:bg-purple-950/60 text-purple-700 dark:text-purple-300 text-xs font-bold">Selasa, 10 November 2026</span>
                 <span class="inline-flex items-center gap-1 text-[10px] uppercase font-bold text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle" class="w-3 h-3"></i> Terlaksana</span>
               </div>
-              <h4 class="font-bold text-slate-900 dark:text-white text-base">Penguatan Literasi dan Numerasi</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1"><i data-lucide="map-pin" class="w-3 h-3 inline mr-1"></i>SDN Penggung 1 (8 JP)</p>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base">Kalijaga Night Session</h4>
+              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Sharing session, talk show dan live music at Ulon Cafe.</p>
             </div>
 
             <div class="p-5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80">
               <div class="flex items-center justify-between mb-2">
-                <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs font-bold">Oktober 2026</span>
+                <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs font-bold">Sabtu, 7 November 2026</span>
                 <span class="inline-flex items-center gap-1 text-[10px] uppercase font-bold text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle" class="w-3 h-3"></i> Terlaksana</span>
               </div>
-              <h4 class="font-bold text-slate-900 dark:text-white text-base">Penguatan Sistem Penjaminan Mutu Internal (SPMI)</h4>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base">Penguatan SPMI</h4>
               <p class="text-xs text-slate-600 dark:text-slate-400 mt-1"><i data-lucide="map-pin" class="w-3 h-3 inline mr-1"></i>SDN Kebon Pelok (8 JP)</p>
             </div>
 
@@ -606,26 +511,38 @@
 
             <div class="p-5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80">
               <div class="flex items-center justify-between mb-2">
-                <span class="inline-block px-2.5 py-1 rounded-md bg-purple-100 dark:bg-purple-950/60 text-purple-700 dark:text-purple-300 text-xs font-bold">Rabu, 28 Oktober 2026</span>
+                <span class="inline-block px-2.5 py-1 rounded-md bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400 text-xs font-bold">Minggu, 11 Oktober 2026</span>
                 <span class="inline-flex items-center gap-1 text-[10px] uppercase font-bold text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle" class="w-3 h-3"></i> Terlaksana</span>
               </div>
-              <h4 class="font-bold text-slate-900 dark:text-white text-base">Kalijaga Night Session</h4>
-              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Sharing session, talk show &amp; live music (Sundaze Coffee &amp; Eatery / Ulon Cafe).</p>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base">Lomba Mata Pelajaran Siswa</h4>
+              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1">Lomba mata pelajaran piala Wali Kota Cirebon.</p>
             </div>
 
-            <div class="md:col-span-2 p-5 rounded-2xl bg-brand-50/70 dark:bg-brand-950/40 border border-brand-200 dark:border-brand-800">
+            <div id="antologi" class="p-5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 scroll-mt-24">
               <div class="flex items-center justify-between mb-2">
-                <span class="inline-block px-2.5 py-1 rounded-md bg-brand-600 text-white text-xs font-bold">November 2026</span>
-                <span class="inline-flex items-center gap-1 text-[10px] uppercase font-bold text-emerald-700 dark:text-emerald-400"><i data-lucide="check-circle" class="w-3.5 h-3.5"></i> Sukses Terlaksana</span>
+                <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs font-bold">Kamis, 1 Oktober 2026</span>
+                <span class="inline-flex items-center gap-1 text-[10px] uppercase font-bold text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle" class="w-3 h-3"></i> Terlaksana</span>
               </div>
-              <h4 class="font-bold text-brand-900 dark:text-brand-100 text-base">Kalijaga Festival &amp; Festival Guru Kalijaga 2026</h4>
-              <p class="text-xs text-brand-800/80 dark:text-brand-200/80 mt-1">Pameran karya, lomba guru &amp; siswa di SDN Penggung 1 serta Festival Guru Kalijaga di SD CIS (4 JP).</p>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base">Writing Class Online Guru Gugus IV</h4>
+              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1 mb-2.5">Bimbingan penulisan naskah artikel ilmiah dan buku antologi guru Gugus IV.</p>
+              <a href="https://forms.gle/p9T7NWdPCNrfofsZ9" target="_blank" rel="noopener noreferrer" onclick="playBeep(520)" class="inline-flex items-center gap-1.5 text-xs font-bold text-brand-600 dark:text-brand-400 hover:underline">
+                <i data-lucide="pen-tool" class="w-3.5 h-3.5"></i> Arsip Formulir Antologi &ldquo;Sisi Lain&rdquo;
+              </a>
+            </div>
+
+            <div class="p-5 rounded-2xl bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80">
+              <div class="flex items-center justify-between mb-2">
+                <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-700 dark:text-slate-300 text-xs font-bold">Selasa, 29 September 2026</span>
+                <span class="inline-flex items-center gap-1 text-[10px] uppercase font-bold text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle" class="w-3 h-3"></i> Terlaksana</span>
+              </div>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base">Workshop Peran Pengawas dalam Administrasi Kelas</h4>
+              <p class="text-xs text-slate-600 dark:text-slate-400 mt-1"><i data-lucide="map-pin" class="w-3 h-3 inline mr-1"></i>SDN Taman Kalijaga Permai (4 JP)</p>
             </div>
 
           </div>
         </div>
 
-        <!-- Konten Tab 2: Arsip Program Semester 1 -->
+        <!-- Konten Tab 2: Arsip Program 2026 -->
         <div id="tab-arsip" class="tab-content">
           <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
             
@@ -634,7 +551,7 @@
                 <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold">Sabtu, 24 Januari 2026</span>
                 <span class="inline-flex items-center gap-1 text-[10px] uppercase font-bold text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle" class="w-3 h-3"></i> Terlaksana</span>
               </div>
-              <h4 class="font-bold text-slate-900 dark:text-white text-base">Pemanfaatan PID di Sekolah Dasar</h4>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base">Pemanfaatan Papan Interaktif Digital (PID)</h4>
               <p class="text-xs text-slate-600 dark:text-slate-400 mt-1"><i data-lucide="map-pin" class="w-3 h-3 inline mr-1"></i>SDN Kalijaga Permai (4 JP)</p>
             </div>
 
@@ -643,7 +560,7 @@
                 <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold">Sabtu, 14 Februari 2026</span>
                 <span class="inline-flex items-center gap-1 text-[10px] uppercase font-bold text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle" class="w-3 h-3"></i> Terlaksana</span>
               </div>
-              <h4 class="font-bold text-slate-900 dark:text-white text-base">Pembelajaran Coding di Sekolah Dasar</h4>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base">Pembelajaran Koding &amp; Kecerdasan Artifisial</h4>
               <p class="text-xs text-slate-600 dark:text-slate-400 mt-1"><i data-lucide="map-pin" class="w-3 h-3 inline mr-1"></i>SDN Argasunya (4 JP)</p>
             </div>
 
@@ -652,7 +569,7 @@
                 <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold">Sabtu, 11 April 2026</span>
                 <span class="inline-flex items-center gap-1 text-[10px] uppercase font-bold text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle" class="w-3 h-3"></i> Terlaksana</span>
               </div>
-              <h4 class="font-bold text-slate-900 dark:text-white text-base">Halal Bihalal: Fitrah Pendidik</h4>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base">Halalbihalal &amp; Penguatan Karakter Guru</h4>
               <p class="text-xs text-slate-600 dark:text-slate-400 mt-1"><i data-lucide="map-pin" class="w-3 h-3 inline mr-1"></i>SDN Pesantren (4 JP)</p>
             </div>
 
@@ -661,7 +578,7 @@
                 <span class="inline-block px-2.5 py-1 rounded-md bg-slate-100 dark:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-bold">Sabtu, 16 Mei 2026</span>
                 <span class="inline-flex items-center gap-1 text-[10px] uppercase font-bold text-emerald-600 dark:text-emerald-400"><i data-lucide="check-circle" class="w-3 h-3"></i> Terlaksana</span>
               </div>
-              <h4 class="font-bold text-slate-900 dark:text-white text-base">Implementasi Media Pembelajaran Digital</h4>
+              <h4 class="font-bold text-slate-900 dark:text-white text-base">Pembuatan Media Pembelajaran Digital</h4>
               <p class="text-xs text-slate-600 dark:text-slate-400 mt-1"><i data-lucide="map-pin" class="w-3 h-3 inline mr-1"></i>SDIT Muhammadiyah (4 JP)</p>
             </div>
 
