@@ -4,6 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>KKG Gugus IV Kalijaga - Website Resmi & Portal e-Sertifikat 2026</title>
+  <link rel="icon" type="image/png" href="logo-icon.png">
   
   <!-- Tailwind CSS CDN -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -62,7 +63,7 @@
 
   <!-- Tag Audio Background -->
   <audio id="bgMusic" loop preload="auto">
-    <source src="Mata Air.mp3?v=2" type="audio/mpeg">
+    <source src="Mata Air.mp3" type="audio/mpeg">
   </audio>
 
   <!-- Audio Synthesizer -->
@@ -87,8 +88,16 @@
   <header class="sticky top-0 z-40 w-full backdrop-blur-md bg-white/90 dark:bg-slate-900/90 border-b border-slate-200 dark:border-slate-800 transition-colors">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 h-18 flex items-center justify-between py-3">
       <a href="#beranda" onclick="playBeep(520)" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 to-indigo-600 flex items-center justify-center text-white shadow-md shadow-brand-500/20 group-hover:scale-105 transition-transform">
-          <i data-lucide="book-open" class="w-5 h-5"></i>
+        <div class="relative flex items-center justify-center shrink-0">
+          <img
+            src="logo-icon.png"
+            alt="Logo KKG Gugus IV Kalijaga"
+            class="h-10 w-10 object-contain group-hover:scale-105 transition-transform"
+            onerror="this.style.display='none'; this.nextElementSibling.classList.remove('hidden'); this.nextElementSibling.classList.add('flex');"
+          >
+          <div class="hidden w-10 h-10 rounded-xl bg-gradient-to-tr from-brand-600 to-indigo-600 items-center justify-center text-white shadow-md shadow-brand-500/20 group-hover:scale-105 transition-transform">
+            <i data-lucide="book-open" class="w-5 h-5"></i>
+          </div>
         </div>
         <div>
           <span class="block text-[10px] sm:text-xs uppercase tracking-widest font-semibold text-slate-500 dark:text-slate-400">Website Resmi</span>
@@ -104,7 +113,7 @@
             <i data-lucide="award" class="w-3.5 h-3.5"></i> Klaim e-Sertifikat
           </a>
           <a href="#materi" onclick="playBeep(520)" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Administrasi Pembelajaran</a>
-          <a href="/funmatch/" onclick="playBeep(700)" class="px-3 py-1.5 rounded-lg bg-orange-500 hover:bg-orange-600 text-white font-bold text-xs transition-all flex items-center gap-1 shadow-sm">Fun Match Futsal</a>
+          <a href="/funmatch/" onclick="playBeep(700)" class="px-3 py-1.5 rounded-lg bg-orange-500 hover:bg-orange-600 text-white font-bold text-xs transition-all flex items-center gap-1 shadow-sm">⚽ Fun Match Futsal</a>
           <a href="#fest" onclick="playBeep(520)" class="hover:text-brand-600 dark:hover:text-brand-400 transition-colors">Kalijaga Fest 2026</a>
         </nav>
 
@@ -129,7 +138,7 @@
         <span class="px-2 py-0.5 rounded-full bg-emerald-600 text-white text-[10px] uppercase">Aktif</span>
       </a>
       <a href="#materi" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Administrasi Pembelajaran</a>
-      <a href="/funmatch/" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-orange-600 dark:text-orange-400 hover:bg-orange-50 dark:hover:bg-slate-800">Fun Match Futsal</a>
+      <a href="/funmatch/" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-bold text-orange-600 dark:text-orange-400 hover:bg-orange-50 dark:hover:bg-slate-800">⚽ Fun Match Futsal</a>
       <a href="#fest" onclick="closeMobileMenu()" class="block px-3 py-2 rounded-xl text-sm font-semibold text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800">Kalijaga Fest 2026</a>
     </div>
   </header>
@@ -593,9 +602,17 @@
   <footer class="border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 py-12 transition-colors">
     <div class="max-w-5xl mx-auto px-4 sm:px-6">
       <div class="flex flex-col sm:flex-row items-center justify-between gap-6 pb-8 border-b border-slate-200 dark:border-slate-800">
-        <div>
-          <h4 class="text-base font-bold text-slate-900 dark:text-white">Kelompok Kerja Guru (KKG) Gugus IV Kalijaga</h4>
-          <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Kecamatan Harjamukti - Kota Cirebon</p>
+        <div class="flex flex-col sm:flex-row items-center gap-4 text-center sm:text-left">
+          <img
+            src="logo-kkg-full.png"
+            alt="Logo KKG Gugus IV Kalijaga"
+            class="h-16 w-auto object-contain bg-white/95 p-2 rounded-xl shadow-sm shrink-0"
+            onerror="this.style.display='none'"
+          >
+          <div>
+            <h4 class="text-base font-bold text-slate-900 dark:text-white">Kelompok Kerja Guru (KKG) Gugus IV Kalijaga</h4>
+            <p class="text-xs text-slate-500 dark:text-slate-400 mt-1">Kecamatan Harjamukti - Kota Cirebon</p>
+          </div>
         </div>
         <div class="flex items-center gap-4">
           <a href="https://www.instagram.com/thegugus4_/" target="_blank" rel="noopener noreferrer" onclick="playBeep(520)" class="flex items-center gap-2 px-3 py-1.5 rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 text-xs font-semibold hover:text-pink-600 dark:hover:text-pink-400 transition-colors">
@@ -614,11 +631,25 @@
     </div>
   </footer>
 
-  <!-- Floating WA -->
-  <a href="https://wa.me/6281770050352?text=Halo%20Panitia%20KKG%20Gugus%20IV%2C%20saya%20ingin%20bertanya%20seputar%20e-Sertifikat%20dan%20agenda%20KKG." target="_blank" rel="noopener noreferrer" onclick="playBeep(800)" class="fixed bottom-6 right-6 z-50 flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs sm:text-sm shadow-xl shadow-emerald-600/30 hover:shadow-emerald-600/50 transition-all hover:scale-105" title="Hubungi Panitia">
-    <i data-lucide="message-circle" class="w-5 h-5"></i>
-    <span>Tanya Panitia</span>
-  </a>
+  <!-- Floating Controls (Musik Latar & Tanya Panitia) -->
+  <div class="fixed bottom-6 right-6 z-50 flex items-center gap-2.5">
+    <button
+      id="musicToggleBtn"
+      type="button"
+      onclick="toggleBgMusic()"
+      class="p-3 rounded-full bg-white/95 dark:bg-slate-800/95 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:text-brand-600 dark:hover:text-brand-400 shadow-lg transition-all hover:scale-105"
+      title="Putar / Hentikan Musik Latar"
+      aria-label="Kontrol Musik Latar"
+    >
+      <i id="musicIconOn" data-lucide="volume-2" class="w-5 h-5 hidden text-brand-600 dark:text-brand-400"></i>
+      <i id="musicIconOff" data-lucide="volume-x" class="w-5 h-5"></i>
+    </button>
+
+    <a href="https://wa.me/6281770050352?text=Halo%20Panitia%20KKG%20Gugus%20IV%2C%20saya%20ingin%20bertanya%20seputar%20e-Sertifikat%20dan%20agenda%20KKG." target="_blank" rel="noopener noreferrer" onclick="playBeep(800)" class="flex items-center gap-2.5 px-4 py-3 rounded-full bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs sm:text-sm shadow-xl shadow-emerald-600/30 hover:shadow-emerald-600/50 transition-all hover:scale-105" title="Hubungi Panitia">
+      <i data-lucide="message-circle" class="w-5 h-5"></i>
+      <span>Tanya Panitia</span>
+    </a>
+  </div>
 
   <!-- Scripts -->
   <script>
@@ -637,14 +668,39 @@
     }
 
     // Trigger Autoplay Lagu Mata Air
+    function updateMusicUI(isPlaying) {
+      const iconOn = document.getElementById('musicIconOn');
+      const iconOff = document.getElementById('musicIconOff');
+      if (!iconOn || !iconOff) return;
+      if (isPlaying) {
+        iconOn.classList.remove('hidden');
+        iconOff.classList.add('hidden');
+      } else {
+        iconOn.classList.add('hidden');
+        iconOff.classList.remove('hidden');
+      }
+    }
+
+    function toggleBgMusic() {
+      const music = document.getElementById('bgMusic');
+      if (!music) return;
+      if (music.paused) {
+        music.volume = 0.3;
+        music.play().then(() => updateMusicUI(true)).catch(() => updateMusicUI(false));
+      } else {
+        music.pause();
+        updateMusicUI(false);
+      }
+    }
+
     function playMataAir() {
       const music = document.getElementById('bgMusic');
       if (music) {
         music.volume = 0.3;
         music.play().then(() => {
-          console.log("Mata Air playing...");
-        }).catch(err => {
-          console.log("Autoplay blocked:", err);
+          updateMusicUI(true);
+        }).catch(() => {
+          updateMusicUI(false);
         });
       }
       window.removeEventListener('click', playMataAir);
